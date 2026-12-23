@@ -91,6 +91,8 @@ To the glitch art community, who were breaking files on purpose long before this
 - [rot](https://github.com/closestfriend/rot) for saving a JPEG until it falls apart, in the browser
 - [byebyte](https://www.npmjs.com/package/byebyte) and [bndr](https://github.com/Xpktro/bndr) for breaking and bending files
 
+Built with [Claude](https://claude.com/claude-code).
+
 ## Licence
 
 [MIT](LICENSE). All the pictures and sounds are made by the scripts in `art/`, so they're covered too.
