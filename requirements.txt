@@ -1,0 +1,5 @@
+PySide6-Essentials>=6.7
+numpy>=2.0
+opencv-python>=4.10
+pillow>=11
+pygame-ce>=2.5

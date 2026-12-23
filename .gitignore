@@ -1,0 +1,9 @@
+# things that got microwaved
+leftovers/
+
+# this machine only
+settings.json
+log.txt
+*.lnk
+__pycache__/
+*.pyc
