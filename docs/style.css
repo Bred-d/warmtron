@@ -20,7 +20,7 @@ a { color: inherit; text-underline-offset: 3px; }
 code { font: 14px var(--mono); background: #e9dcbd; padding: 3px 7px; border-radius: 4px; overflow-wrap: anywhere; }
 .small { font-size: 15px; }
 
-.kitchen { position: relative; isolation: isolate; overflow: hidden; background: radial-gradient(90% 60% at 30% 0, #3a8085, var(--wall) 55%, var(--wall-deep)); color: var(--cream); }
+.kitchen { position: relative; isolation: isolate; overflow: hidden; overflow: clip; background: radial-gradient(90% 60% at 30% 0, #3a8085, var(--wall) 55%, var(--wall-deep)); color: var(--cream); }
 /* the tablecloth, laid flat in perspective */
 .stage { position: relative; margin-top: 84px; }
 .stage::before { content: ""; position: absolute; z-index: -1; left: calc(50% - 160vw); width: 320vw; top: max(60%, 285px); height: 2600px;
